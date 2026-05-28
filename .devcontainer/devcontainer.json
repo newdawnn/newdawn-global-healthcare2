@@ -1,0 +1,7 @@
+export default function Home() {
+  return (
+    <div>
+      <h1>NEWDAWN GLOBAL HEALTHCARE NIGERIA</h1>
+    </div>
+  )
+}
